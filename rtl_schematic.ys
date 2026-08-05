@@ -1,0 +1,13 @@
+read_verilog alu.v
+read_verilog control_unit.v
+read_verilog instruction_decoder.v
+read_verilog program_counter.v
+read_verilog reg_file.v
+read_verilog data_memory.v
+read_verilog instruction_rom.v
+read_verilog cpu.v
+hierarchy -top cpu
+proc
+opt
+memory_collect
+write_json cpu_rtl.json
